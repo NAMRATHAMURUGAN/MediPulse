@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+scikit-learn
+pandas
+numpy
+python-multipart
+
+# If you used CORS:
+
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+scikit-learn
+pandas
+numpy
+python-multipart
+python-dotenv
